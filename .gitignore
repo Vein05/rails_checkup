@@ -1,0 +1,10 @@
+notes/
+
+.bundle/
+coverage/
+log/
+pkg/
+tmp/
+
+*.gem
+.DS_Store
