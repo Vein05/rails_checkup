@@ -1,4 +1,6 @@
 notes/
+sample_apps/
+Gemfile.lock
 
 .bundle/
 coverage/

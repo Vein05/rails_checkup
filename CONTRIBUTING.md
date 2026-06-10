@@ -2,16 +2,16 @@
 
 `rails_checkup` is designed to stay small.
 
-The project should feel like a senior Rails developer triaging two trusted
-tools: Brakeman for Rails code warnings and bundler-audit for dependency
-advisories.
+The project should feel like a senior Rails developer triaging trusted scanner
+output. Today that means Brakeman for Rails code warnings; dependency advisory
+checks can follow once the first scanner path is solid.
 
 ## Scope
 
 Good first-version contributions should improve one of these areas:
 
 - running Brakeman reliably,
-- running bundler-audit reliably,
+- adding dependency advisory checks once the Brakeman path is stable,
 - parsing documented JSON output,
 - producing a clear text report,
 - producing stable JSON,
@@ -58,9 +58,8 @@ can run real scanners after the core behavior is stable.
 Useful tests include:
 
 - Brakeman warning parsing,
-- bundler-audit advisory parsing,
+- dependency advisory parsing,
 - tool failure handling,
 - text report ordering,
 - JSON schema stability,
 - CI exit behavior.
-
