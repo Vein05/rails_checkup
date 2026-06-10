@@ -1,0 +1,60 @@
+{
+  "scan_info": {
+    "app_path": ".",
+    "rails_version": "7.0.0"
+  },
+  "warnings": [
+    {
+      "warning_type": "SQL Injection",
+      "warning_code": 0,
+      "fingerprint": "sql-1",
+      "message": "Possible SQL injection",
+      "file": "app/controllers/search_controller.rb",
+      "line": 18,
+      "code": "User.where(\"name = '#{params[:q]}'\")",
+      "confidence": "High",
+      "link": "https://brakemanscanner.org/docs/warning_types/sql_injection/"
+    },
+    {
+      "warning_type": "Cross Site Scripting",
+      "fingerprint": "xss-1",
+      "message": "Unescaped model attribute",
+      "file": "app/views/posts/show.html.erb",
+      "line": 4,
+      "code": "raw @post.title",
+      "confidence": "Medium",
+      "link": "https://brakemanscanner.org/docs/warning_types/cross_site_scripting/"
+    },
+    {
+      "warning_type": "Command Injection",
+      "fingerprint": "cmd-1",
+      "message": "Possible command injection",
+      "file": "app/jobs/export_job.rb",
+      "line": 9,
+      "code": "system(\"tar #{params[:path]}\")",
+      "confidence": "High",
+      "link": "https://brakemanscanner.org/docs/warning_types/command_injection/"
+    },
+    {
+      "warning_type": "Mass Assignment",
+      "fingerprint": "mass-1",
+      "message": "Potentially dangerous key allowed for mass assignment",
+      "file": "app/controllers/users_controller.rb",
+      "line": 33,
+      "code": "params.permit!",
+      "confidence": "High",
+      "link": "https://brakemanscanner.org/docs/warning_types/mass_assignment/"
+    },
+    {
+      "warning_type": "Redirect",
+      "fingerprint": "redirect-1",
+      "message": "Possible unprotected redirect",
+      "file": "app/controllers/sessions_controller.rb",
+      "line": 12,
+      "code": "redirect_to params[:next]",
+      "confidence": "High",
+      "link": "https://brakemanscanner.org/docs/warning_types/redirect/"
+    }
+  ]
+}
+

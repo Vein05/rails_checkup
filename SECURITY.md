@@ -19,11 +19,10 @@ Include:
 
 ## Scanner Results
 
-Findings reported by Brakeman or bundler-audit should usually be reported to the
+Findings reported by upstream scanners should usually be reported to the
 application owner, not to `rails_checkup`, unless `rails_checkup` misrepresents
 or corrupts the upstream tool output.
 
 ## Supported Versions
 
 No released versions exist yet.
-
